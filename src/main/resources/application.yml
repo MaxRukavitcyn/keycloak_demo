@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: demo_keycloak
+  datasource:
+    url: jdbc:postgresql://176.123.166.95:5433/test_db
+    username: test_user
+    password: test_user
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: https://176.123.166.95:8443/realms/realm0001
+      client:
+        provider:
+          keycloak:
+            issuer-uri: https://176.123.166.95:8443/realms/realm0001
+            user-name-attribute: preferred_username
+        registration:
+          keycloak:
+            client-id: myclient
+            client-secret: zZxHpvQBO2DgOks5eZo0mroP1d7u5MLS
+            scope: openid
+server:
+  port: 8084
+logging:
+  level:
+    org.springframework.security: DEBUG
+    org.springframework.web.client: DEBUG
+    org.springframework.web.client.RestTemplate: DEBUG
+    org.springframework.security.oauth2: DEBUG

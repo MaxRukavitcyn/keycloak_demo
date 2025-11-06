@@ -1,0 +1,24 @@
+POST http://localhost:9090/realms/OauthTests/protocol/openid-connect/token
+Content-Type: application/x-www-form-urlencoded
+
+client_id=myclient&client_secret=6eL0cvMgpgKVlmMya65O6PO3o7JZzara&username=testuser1&password=test&grant_type=password
+
+###
+
+# curl --location 'https://viauth-dev.aeroflot.ru/realms/realm0001/protocol/openid-connect/token'
+#--header 'Content-Type: application/x-www-form-urlencoded'
+#--data-urlencode 'client_id=admin-cli'
+#--data-urlencode 'grant_type=password'
+#--data-urlencode 'scope=openid'
+#--data-urlencode 'username=epk_test@dev.aeroflot.ru'
+#--data-urlencode 'password=NW4aCBNU'
+POST https://10.245.0.13/realms/realm0001/protocol/openid-connect/token
+Content-Type: application/x-www-form-urlencoded
+
+client_id = admin-cli &
+grant_type = password &
+scope = openid &
+username = epk_test%40dev.aeroflot.ru &
+password = NW4aCBNU
+
+###
