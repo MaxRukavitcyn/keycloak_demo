@@ -2,18 +2,18 @@ spring:
   application:
     name: demo_keycloak
   datasource:
-    url: jdbc:postgresql://176.123.166.95:5433/test_db
+    url: jdbc:postgresql://localhost:5433/test_db
     username: test_user
     password: test_user
   security:
     oauth2:
       resourceserver:
         jwt:
-          issuer-uri: https://176.123.166.95:8443/realms/realm0001
+          issuer-uri: http://localhost:8080/realms/realm0001
       client:
         provider:
           keycloak:
-            issuer-uri: https://176.123.166.95:8443/realms/realm0001
+            issuer-uri: http://localhost:8080/realms/realm0001
             user-name-attribute: preferred_username
         registration:
           keycloak:
